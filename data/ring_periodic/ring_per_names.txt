@@ -1,0 +1,10 @@
+1,PH fixed T/40
+2,PH fixed T/80
+3,PH Newton rule
+4,PH step doubling 1e-2
+5,PH step doubling 1e-3
+6,PH step doubling 1e-4
+7,Gear-2 T/40
+8,Gear-2 T/80
+9,Gear-2 T/160
+10,Gear-2 T/320

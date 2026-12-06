@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the paper."
+title: "MAAT: geometries, meshes, excitations, results and figure scripts"
+type: dataset
+authors:
+  - family-names: Chiariello
+    given-names: Andrea Gaetano
+    affiliation: "Department of Engineering, University of Campania Luigi Vanvitelli"
+    email: andreagaetano.chiariello@unicampania.it
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Chiariello
+      given-names: Andrea Gaetano
+  title: "MAAT: Magnetic Analysis via Adaptive Time-Domain Port-Hamiltonian PEEC with Nonlinear Magnetic Materials"
+  journal: "Energies"
+  year: 2026
+  notes: "submitted; update volume, pages and DOI after publication"
+license: CC-BY-4.0

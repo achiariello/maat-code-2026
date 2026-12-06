@@ -1,0 +1,9 @@
+# MATLAB
+*.asv
+*.autosave
+slprj/
+# figures: the PNG files are kept as a preview, vector PDFs are regenerated
+figures/*.pdf
+# OS
+.DS_Store
+Thumbs.db
